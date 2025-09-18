@@ -1,0 +1,2 @@
+Temp/ScriptUpdater/1034605408\1140419872_Bullet.cs => Assets/Scripts/Bullet.cs
+Temp/ScriptUpdater/1034605408\1068451815_CharacterController2D.cs => Assets/Scripts/CharacterController2D.cs
